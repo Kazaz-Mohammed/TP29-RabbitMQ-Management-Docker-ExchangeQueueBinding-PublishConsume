@@ -248,7 +248,7 @@ docker rm rabbit-server
 
 ## Auteur
 
-Oussama
+Kazaz Mohammed
 
 ---
 
